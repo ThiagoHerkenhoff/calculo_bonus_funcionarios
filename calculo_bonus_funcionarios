@@ -1,0 +1,19 @@
+funcionarios = [
+    {"nome": "Ana", "salario": 3000, "desempenho": 95},
+    {"nome": "Bruno", "salario": 2800, "desempenho": 75},
+    {"nome": "Carla", "salario": 2500, "desempenho": 60}
+]
+
+bonus = [
+    {
+        "nome": item["nome"],
+        "salario": item["salario"],
+        "desempenho": item["desempenho"],
+        "bonus": item["salario"] * 0.2 if item["desempenho"] >= 90
+        else item["salario"] * 0.1 if item["desempenho"] >= 70
+        else item["salario"] * 0.05
+    }
+    for item in funcionarios
+]
+
+print(bonus)
